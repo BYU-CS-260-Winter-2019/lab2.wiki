@@ -80,3 +80,7 @@ To format the results, you need to understand the JSON data that is returned. Th
 We first list the name of the city. Then we loop through the current weather and add an [image for each of the icons used to display the current weather](https://openweathermap.org/weather-conditions). We add the current temperature. We finally loop through the current weather again and add the text description of the weather.
 
 The last thing we do is use `getElementById` and `innerHTML` to set the `#weatherResults` div to contain this list. 
+
+## Additional Details
+
+The JSON object we get from the API has additional information on the current weather. Add this information and format it to display clearly on your web page.
