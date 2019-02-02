@@ -58,7 +58,7 @@ You could also supply a function to call in case of an error.
 
 ## Format the Results
 
-To format the results, you need to understand the JSON data that is returned. This is described in the documentation. I did this:
+To format the results, you need to understand the JSON data that is returned. This is described in the documentation. Replace this last `console.log` with something like the following:
 
 ```
       let results = "";
