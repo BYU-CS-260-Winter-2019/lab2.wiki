@@ -10,6 +10,8 @@ First, edit `index.html` and add a basic form:
   <input id="weatherInput" type="text"></input><br/>
   <input id="weatherSubmit" type="submit" value="Submit"></input>
 </form>
+<div id="weatherResults">
+</div>
 ```
 
 ## Fetching the weather
